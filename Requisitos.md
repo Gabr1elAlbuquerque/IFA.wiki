@@ -44,7 +44,7 @@ Descrevem propriedades do sistema.
 O sistema deve ser escrito na linguagem JavaScript, utilizando o framework Expo do React Native na versão 51.0.28.
 
 ## RNF02 - Sistema de gerenciamento de banco de dados
-A implantação do banco de dados deve ser realizada, nativamente, no SQLite, sendo projetado para ser executado em em plataformas mobile(Android e IOS).
+A implantação do banco de dados deve ser realizada, nativamente, no SQLite, sendo projetado para ser executado em plataformas mobile(IOS).
 
 ## RNF03 - Sistema operacional
-O sistema deve ser executado no Android, a partir da versão 7.0. Além disso, o mesmo pode também ser executado no IOS a partir da versão 15.8.1.
+O sistema deve ser executado no IOS a partir da versão 15.8.1.
