@@ -1,5 +1,5 @@
-# Agendator
-O Agendator é um software criado para simplificar o gerenciamento e a organização de atendimentos. Com ele, você pode armazenar e visualizar seus compromissos de forma rápida e prática, tendo todas as informações organizadas diretamente na sua tela inicial. Assim, você ganha agilidade e facilidade no dia a dia.
+# Sua Lista de Compras
+O Sua Lista de Compras é um software criado para simplificar o gerenciamento e a organização de atendimentos. Com ele, você pode armazenar e visualizar seus compromissos de forma rápida e prática, tendo todas as informações organizadas diretamente na sua tela inicial. Assim, você ganha agilidade e facilidade no dia a dia.
 
 
 ## Objetivos e Motivação
