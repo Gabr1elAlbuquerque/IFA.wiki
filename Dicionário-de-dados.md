@@ -5,9 +5,9 @@ A base de dados do sistema deve possuir o nome DBCompras. Ela deve estar contida
 
 ![image](https://github.com/user-attachments/assets/ff39266a-a5e9-4f2a-a447-f5d4b58890ad)
 
-# Tabelas 
+# Tabela
 
-A seguir são descritas as tabelas a serem modeladas no banco de dados.
+A seguir está descrito a tabela a ser modelada no banco de dados.
 
 ## produtos
 
