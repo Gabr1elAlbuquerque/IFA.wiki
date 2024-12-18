@@ -1,9 +1,9 @@
 # Sua Lista de Compras
-O Sua Lista de Compras é um software criado para simplificar o gerenciamento e a organização de atendimentos. Com ele, você pode armazenar e visualizar seus compromissos de forma rápida e prática, tendo todas as informações organizadas diretamente na sua tela inicial. Assim, você ganha agilidade e facilidade no dia a dia.
+O Sua Lista de Compras(SLC) é um software criado para simplificar o gerenciamento e a organização da lista de compras do usuário. Com ele, você pode armazenar e visualizar seus produtos de forma rápida e prática, tendo todas as informações organizadas diretamente na sua tela inicial. Assim, você ganha agilidade e facilidade no dia a dia.
 
 
 ## Objetivos e Motivação
-O software tem como objetivo e motivação principal facilitar o gerenciamento e a organização de atendimentos do usuário(prestador de serviço). 
+O software tem como objetivo e motivação principal facilitar o gerenciamento e a organização da lista de compras do usuário.
 
 Para visualizar a documentação, consulte:
 
