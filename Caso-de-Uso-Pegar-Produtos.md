@@ -8,4 +8,4 @@ Usuário
 O sistema deve estar em funcionamento, ter ao menos um produto cadastrado e o usuário clicar no checkbox ao lado do produto desejado.
 
 ## Pós-Condição
-Não há.
+Flagar o checkbox e tachar o texto do produto.
