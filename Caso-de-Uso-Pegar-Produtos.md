@@ -1,5 +1,5 @@
 Este requisito é ativado quando o usuário quer indicar que um produto foi pego, clicando no checkbox ao lado do produto desejado.
-Para maiores informações sobre o requisito, consulte o [RF02](https://github.com/Crispim14/Agendator/wiki/RF02)
+Para maiores informações sobre o requisito, consulte o [RF05](https://github.com/Gabr1elAlbuquerque/IFA/wiki/RF05)
 
 ## Autores
 Usuário
