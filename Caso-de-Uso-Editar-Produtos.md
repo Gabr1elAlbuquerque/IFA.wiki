@@ -8,4 +8,4 @@ Usuário
 O sistema deve estar ativo, e o usuário deve ter clicado no produto desejado.
 
 ## Pós-Condição
-O sistema deve redirecionar o usuário de volta à tela principal.
+O sistema deve redirecionar o usuário de volta à tela principal(`TelaInicial`).
